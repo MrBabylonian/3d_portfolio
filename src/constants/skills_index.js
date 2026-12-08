@@ -1,32 +1,29 @@
-import apacheKafkaIcon from "../assets/icons/skills/ApacheKafka.svg";
-import dockerIcon from "../assets/icons/skills/Docker.svg";
+import rustIcon from "../assets/icons/skills/Rust.svg";
+import pythonIcon from "../assets/icons/skills/Python.svg";
+import tsIcon from "../assets/icons/skills/TypeScript.svg";
+import sqlIcon from "../assets/icons/skills/SQL.svg";
 import fastApiIcon from "../assets/icons/skills/FastAPI.svg";
+import langChainIcon from "../assets/icons/skills/LangChain.svg";
+import apacheKafkaIcon from "../assets/icons/skills/ApacheKafka.svg";
+import mongoDBIcon from "../assets/icons/skills/MongoDB.svg";
+import dockerIcon from "../assets/icons/skills/Docker.svg";
+import kubernetesIcon from "../assets/icons/skills/Kubernetes.svg";
+import reactIcon from "../assets/icons/skills/React.svg";
 import gitIcon from "../assets/icons/skills/Git.svg";
 import githubIcon from "../assets/icons/skills/GitHub.svg";
-import htmlIcon from "../assets/icons/skills/HTML.svg";
-import kubernetesIcon from "../assets/icons/skills/Kubernetes.svg";
-import langChainIcon from "../assets/icons/skills/LangChain.svg";
-import mongoDBIcon from "../assets/icons/skills/MongoDB.svg";
-import nodeJsIcon from "../assets/icons/skills/NodeJS.svg";
-import pythonIcon from "../assets/icons/skills/Python.svg";
-import reactIcon from "../assets/icons/skills/React.svg";
-import sqlIcon from "../assets/icons/skills/SQL.svg";
-import tailwindIcon from "../assets/icons/skills/Tailwind.svg";
-import threeJS from "../assets/icons/skills/ThreeJS.svg";
-import tsIcon from "../assets/icons/skills/TypeScript.svg";
 
 export const skills = [
 	{
-		imageUrl: htmlIcon,
-		name: "HTML",
-		type: "Frontend",
-		website: "https://developer.mozilla.org/en-US/docs/Web/HTML",
+		imageUrl: rustIcon,
+		name: "Rust",
+		type: "Language",
+		website: "https://www.rust-lang.org/",
 	},
 	{
-		imageUrl: tailwindIcon,
-		name: "Tailwind",
-		type: "Frontend",
-		website: "https://tailwindcss.com/",
+		imageUrl: pythonIcon,
+		name: "Python",
+		type: "Language",
+		website: "https://www.python.org/",
 	},
 	{
 		imageUrl: tsIcon,
@@ -35,28 +32,10 @@ export const skills = [
 		website: "https://www.typescriptlang.org/",
 	},
 	{
-		imageUrl: threeJS,
-		name: "Three.js",
-		type: "Frontend",
-		website: "https://threejs.org/",
-	},
-	{
-		imageUrl: reactIcon,
-		name: "React",
-		type: "Frontend",
-		website: "https://reactjs.org/",
-	},
-	{
-		imageUrl: nodeJsIcon,
-		name: "Node.js",
-		type: "Backend",
-		website: "https://nodejs.org/",
-	},
-	{
-		imageUrl: pythonIcon,
-		name: "Python",
-		type: "Language",
-		website: "https://www.python.org/",
+		imageUrl: sqlIcon,
+		name: "SQL",
+		type: "Database",
+		website: "https://en.wikipedia.org/wiki/SQL",
 	},
 	{
 		imageUrl: fastApiIcon,
@@ -77,28 +56,28 @@ export const skills = [
 		website: "https://kafka.apache.org/",
 	},
 	{
+		imageUrl: mongoDBIcon,
+		name: "MongoDB",
+		type: "Database",
+		website: "https://www.mongodb.com/",
+	},
+	{
 		imageUrl: dockerIcon,
 		name: "Docker",
-		type: "Backend",
+		type: "DevOps",
 		website: "https://www.docker.com/",
 	},
 	{
 		imageUrl: kubernetesIcon,
 		name: "Kubernetes",
-		type: "Backend",
+		type: "DevOps",
 		website: "https://kubernetes.io/",
 	},
 	{
-		imageUrl: sqlIcon,
-		name: "SQL",
-		type: "Backend",
-		website: "https://en.wikipedia.org/wiki/SQL",
-	},
-	{
-		imageUrl: mongoDBIcon,
-		name: "MongoDB",
-		type: "Backend",
-		website: "https://www.mongodb.com/",
+		imageUrl: reactIcon,
+		name: "React",
+		type: "Frontend",
+		website: "https://reactjs.org/",
 	},
 	{
 		imageUrl: gitIcon,
